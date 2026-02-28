@@ -1,0 +1,8 @@
+streamlit
+python-docx
+PyPDF2
+reportlab
+PyMuPDF
+fpdf
+flask
+werkzeug
